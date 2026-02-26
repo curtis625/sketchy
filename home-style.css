@@ -1,0 +1,16 @@
+@charset "UTF-8";
+/* CSS Document */
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: hsl(175, 100%, 25%);
+  font-family: "Silkscreen", sans-serif;
+}
+h1, p, a {
+    color: hsl(0,0%,100%);
+}
+canvas {
+display: block;
+margin: auto;
+}
+
